@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<!-- saved from url=(1501)https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/85743268/9c87270e-4cf8-4657-a9c2-d107cea08691/index.html?AWSAccessKeyId=ASIA2F3EMEYE32IKJPG3&Signature=YHZ2dHXVqNVwbn5j4q27fNOkHkk%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEBkaCXVzLWVhc3QtMSJHMEUCIQCBVbJ1VtMCUsWXvFK9EjBcpNkSayHMNN8qUWgbnAtC%2BAIgNpL2RfGoAPtOTqZZULQaP%2BcOUg3LVvWi9ICKpFQX8TQq8QQIYRABGgw2OTk3NTMzMDk3MDUiDA9DBCv5JcaL3v%2B5aSrOBF0WOvbQCJylz32%2BTGQjVHqWbtNqfJZdnISD6G9FTFIQEAUcAumYtjbHfjvogV0EAm%2F482IWi2EjusyzCM1qZ4HLe61G5AQw5Qn%2FL5jeeRHguWgpYlv7XnBIsVxkjMT1NHggpPFpOxn4sOMjS%2BiIEpFPHbmS5TebRo9zL1OembQhgQ5louuiXMinvv0Agy1JuSa7onOCsSWiWmIROZrspFP374N1DLd9xjQH9GL23ae6YR7GtZA2cnUizW3AE2E3AU8H%2BXztbAKAQMnk%2BaBuMIz1%2F1ucLf6J4JizkBRY2luGkqjzWm5kXwfR57Zm2yLhjAmQA1D4zI%2FTgJMZpaedXx4aYDraISuvRFmHq8ZkFei0n3wO3yLBOoGVnHFHSNSV%2BoOas%2Fs16hVtsmzmMn6FbmSZlodThUVZsuyOCRqmjjRfA8is38QJAC8XjKGaAkIPLml5sPtk%2B3JFSxnFOnQ%2FvcuTklAsCGE%2FUa9zPEbV3wmuhjuKdbZNcJElCw6fPzmGUjN6A785WW%2FX8HGnM2fcg%2BsLTpjurwJEBLhRH6WUFVEgn1Kl1XW668SjYt2TrRJvAOrkDBf%2FcwXcfx%2B5tAmCXtIpWltVLQw1TjVaLd2cdFY3nqMqAR3AaA7Iu60CPZYasAVH0MhO%2FuTSFvTc4hkfTdjrdvN1rbW8dtV77VifVCgUbK4Oe0ui0XNsNm%2BqYRRPZ9byA4mlrxKY%2F2dZLylcdz6usjo00IDXNxYNvXRpniwHrb5Bz%2BApvbi83uKeDt%2Bozqngp0EgVSBSiyJazRcBMIW2%2FcQGOpoB6ihG3l828QCsShH4Ntlen0d7RVYJy0TnYF%2Fcc4LmBhZRH8m94v%2BIcYHfvd59tPjkJ2CClvWN0udNGkpTpISUBZmLd8oLZeU389hWTdpLu%2BiPNOTDgL8BwiWXBKzgvozbU0B9STIkFw9ycJywT8sB6CLKIU%2FUDRCORmEyY5mybtTnQLdNazr7ohtYRnMHMwHQoHP25l1Di2R%2BuQ%3D%3D&Expires=1755275282 -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Particle Universe - Interactive Physics Sandbox</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Main Canvas -->
+    <canvas id="particleCanvas"></canvas>
+    
+    <!-- Tool Palette -->
+    <div id="toolPalette" class="tool-palette">
+        <div class="palette-header">
+            <h3>Particle Universe</h3>
+            <div class="performance-info">
+                <span id="particleCount">0</span> particles
+                <span id="fpsDisplay">60</span> fps
+            </div>
+        </div>
+        
+        <!-- Particle Type Selector -->
+        <div class="particle-types">
+            <h4>Particle Types</h4>
+            <div class="type-buttons">
+                <button class="type-btn active" data-type="liquid" title="Liquid - Flows and merges">
+                    <div class="type-color" style="background: #00BFFF;"></div>
+                    <span>Liquid</span>
+                </button>
+                <button class="type-btn" data-type="fire" title="Fire - Burns and rises">
+                    <div class="type-color" style="background: #FF4500;"></div>
+                    <span>Fire</span>
+                </button>
+                <button class="type-btn" data-type="electric" title="Electric - Creates arcs">
+                    <div class="type-color" style="background: #FFFF00;"></div>
+                    <span>Electric</span>
+                </button>
+                <button class="type-btn" data-type="gravity" title="Gravity Well - Attracts others">
+                    <div class="type-color" style="background: #9932CC;"></div>
+                    <span>Gravity</span>
+                </button>
+                <button class="type-btn" data-type="explosive" title="Explosive - Creates shockwaves">
+                    <div class="type-color" style="background: #FF6347;"></div>
+                    <span>Explosive</span>
+                </button>
+                <button class="type-btn" data-type="rainbow" title="Rainbow - Changes colors">
+                    <div class="type-color" style="background: #FF1493;"></div>
+                    <span>Rainbow</span>
+                </button>
+                <button class="type-btn" data-type="ice" title="Ice - Freezes others">
+                    <div class="type-color" style="background: #00CED1;"></div>
+                    <span>Ice</span>
+                </button>
+                <button class="type-btn" data-type="plasma" title="Plasma - High energy">
+                    <div class="type-color" style="background: #FF00FF;"></div>
+                    <span>Plasma</span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Tools -->
+        <div class="tools">
+            <h4>Tools</h4>
+            <div class="tool-buttons">
+                <button class="tool-btn active" data-tool="brush" title="Paint particles (1)">
+                    <span class="tool-icon">🎨</span>
+                    <span>Brush</span>
+                </button>
+                <button class="tool-btn" data-tool="gravity" title="Create gravity well (2)">
+                    <span class="tool-icon">🌀</span>
+                    <span>Gravity Well</span>
+                </button>
+                <button class="tool-btn" data-tool="spark" title="Electric arc (3)">
+                    <span class="tool-icon">⚡</span>
+                    <span>Lightning</span>
+                </button>
+                <button class="tool-btn" data-tool="tornado" title="Swirl particles (4)">
+                    <span class="tool-icon">🌪️</span>
+                    <span>Tornado</span>
+                </button>
+                <button class="tool-btn" data-tool="eraser" title="Remove particles (5)">
+                    <span class="tool-icon">🧽</span>
+                    <span>Eraser</span>
+                </button>
+                <button class="tool-btn" data-tool="explode" title="Create explosion (6)">
+                    <span class="tool-icon">💥</span>
+                    <span>Explosion</span>
+                </button>
+                <button class="tool-btn" data-tool="freeze" title="Freeze particles (7)">
+                    <span class="tool-icon">❄️</span>
+                    <span>Freeze</span>
+                </button>
+                <button class="tool-btn" data-tool="heat" title="Heat particles (8)">
+                    <span class="tool-icon">🔥</span>
+                    <span>Heat Wave</span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Settings -->
+        <div class="settings">
+            <h4>Settings</h4>
+            <div class="setting-row">
+                <label for="brushSize">Brush Size:</label>
+                <input type="range" id="brushSize" min="5" max="50" value="20">
+                <span id="brushSizeValue">20</span>
+            </div>
+            <div class="setting-row">
+                <label for="gravity">Gravity:</label>
+                <input type="range" id="gravity" min="0" max="20" value="2" step="0.1">
+                <span id="gravityValue">0.2</span>
+            </div>
+        </div>
+        
+        <!-- Controls -->
+        <div class="controls">
+            <button id="pauseBtn" class="btn btn--secondary">Pause</button>
+            <button id="clearBtn" class="btn btn--outline">Clear All</button>
+        </div>
+    </div>
+    
+    <!-- Welcome Overlay -->
+    <div id="welcome" class="welcome-overlay">
+        <div class="welcome-content">
+            <h1>🌌 Particle Universe</h1>
+            <p>An interactive physics sandbox where you can create beautiful particle effects and watch them interact with realistic physics.</p>
+            
+            <div class="quick-tips">
+                <div class="tip">
+                    <span class="tip-icon">🎨</span>
+                    <div>
+                        <strong>Paint Particles</strong>
+                        <p>Click and drag to create particles</p>
+                    </div>
+                </div>
+                <div class="tip">
+                    <span class="tip-icon">⚡</span>
+                    <div>
+                        <strong>Mix Types</strong>
+                        <p>Different particle types interact uniquely</p>
+                    </div>
+                </div>
+                <div class="tip">
+                    <span class="tip-icon">🌀</span>
+                    <div>
+                        <strong>Use Tools</strong>
+                        <p>Experiment with gravity wells, explosions, and more</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button id="startBtn" class="btn btn--primary btn--lg">Start Creating!</button>
+            
+            <div class="controls-info">
+                <p><strong>Controls:</strong> Mouse/Touch to interact • Keyboard 1-8 for tools • Space to pause</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+
+</body></html>
